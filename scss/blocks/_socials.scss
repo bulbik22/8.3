@@ -1,0 +1,23 @@
+.socials {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    align-items: center;
+
+
+    &__link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $color-river-bed;
+        transition: color $transition-300;
+
+        &:hover,
+        &:focus-visible {
+            outline: none;
+            color: $color-ecru-white;
+        }
+    }
+
+}
